@@ -3,3 +3,4 @@
 이 방식은 안정성이 떨어지기 때문에, pcb의 필요성을 느껴 pcb를 설계하게 되었다.
 pcb를 설계할 때는 kicad10.0을 사용하였고, jlcpcb에 주문을 했다.
 <img width="626" height="768" alt="image" src="https://github.com/user-attachments/assets/0f4ba1d5-e7c5-4317-8169-84c8950f7a6f" />
+pcb를 설계하고,조립하였을 때 
